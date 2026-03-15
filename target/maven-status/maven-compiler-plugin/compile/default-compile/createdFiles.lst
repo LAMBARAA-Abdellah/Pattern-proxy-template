@@ -1,0 +1,7 @@
+org\example\patterns\template\JSONDataProcessor.class
+org\example\patterns\proxy\ProxyImage.class
+org\example\patterns\proxy\Image.class
+org\example\patterns\template\DataProcessor.class
+org\example\patterns\proxy\RealImage.class
+org\example\patterns\template\CSVDataProcessor.class
+org\example\patterns\Main.class
